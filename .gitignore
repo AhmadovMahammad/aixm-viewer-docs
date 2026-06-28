@@ -1,0 +1,11 @@
+# Local virtualenv (create your own with: python -m venv .venv)
+.venv/
+venv/
+env/
+
+# MkDocs build output
+site/
+
+# Python caches
+__pycache__/
+*.pyc

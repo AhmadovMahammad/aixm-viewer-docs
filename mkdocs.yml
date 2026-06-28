@@ -1,0 +1,167 @@
+site_name: AIXM Viewer Documentation
+site_description: User guide for AixmViewer - an aeronautical (AIXM) GIS map viewer.
+site_author: R.I.S.K. Company
+# Update this to the real hosting URL once known - it is used for social card og:image links.
+site_url: https://risk.az/aixm-viewer/
+
+# Footer copyright with a link back to R.I.S.K.
+copyright: Copyright &copy; 2026 <a href="https://risk.az/" target="_blank" rel="noopener">R.I.S.K. Company</a>
+
+theme:
+  name: material
+  language: en
+  favicon: assets/favicon.png
+  # No header logo (neither a custom image nor a default icon) - just the site title.
+  font:
+    text: Inter
+    code: JetBrains Mono
+  # Light theme only - the docs site does not offer a dark mode toggle.
+  palette:
+    scheme: default
+    primary: custom
+    accent: custom
+  features:
+    # No top tab bar - all sections live in a tidy collapsible left sidebar.
+    - navigation.expand
+    - navigation.tracking
+    - navigation.top
+    - navigation.indexes
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.tooltips
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.keys
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+plugins:
+  - search:
+      lang:
+        - en
+        - ru
+  - social:
+      cards_layout_options:
+        background_color: "#00437f"
+  - glightbox:
+      touchNavigation: true
+      loop: false
+      effect: zoom
+      zoomable: true
+      draggable: true
+  - minify:
+      minify_html: true
+      minify_css: true
+      minify_js: true
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: ru
+          name: Русский
+          build: true
+          nav_translations:
+            Home: Главная
+            The Workspace: Рабочая область
+            Getting Started: Начало работы
+            Loading Data: Загрузка данных
+            Map & Navigation: Карта и навигация
+            The Map View: Просмотр карты
+            Base Maps: Базовые карты
+            Coordinates & Go To Location: Координаты и переход к месту
+            Measure Tool: Инструмент измерения
+            Working with Data: Работа с данными
+            AIXM Data: Данные AIXM
+            Shapefile & GeoJSON: Shapefile и GeoJSON
+            Layers: Слои
+            Filtering: Фильтрация
+            Table of Attributes: Таблица атрибутов
+            Feature Info: Сведения об объекте
+            Styling: Стилизация
+            Feature Styling: Стилизация объектов
+            Style Editors: Редакторы стилей
+            Labels: Подписи
+            Themes: Темы
+            Overview: Обзор
+            Built-in & Bundled Themes: Встроенные и поставляемые темы
+            Creating a Custom Theme: Создание собственной темы
+            Settings & Configuration: Параметры и конфигурация
+            Settings Reference: Справочник параметров
+            Configuration Files: Файлы конфигурации
+            Localization: Локализация
+            Reference: Справочник
+            Keyboard & Mouse: Клавиатура и мышь
+            File Locations: Расположение файлов
+            About R.I.S.K.: О компании R.I.S.K.
+
+nav:
+  - Home: index.md
+  - The Workspace: workspace.md
+  - Getting Started:
+      - Loading Data: getting-started/loading-data.md
+  - Map & Navigation:
+      - The Map View: map/map-view.md
+      - Base Maps: map/base-maps.md
+      - Coordinates & Go To Location: map/coordinates.md
+      - Measure Tool: map/measure.md
+  - Working with Data:
+      - AIXM Data: data/aixm.md
+      - Shapefile & GeoJSON: data/shapefile-geojson.md
+      - Layers: data/layers.md
+      - Filtering: data/filtering.md
+      - Table of Attributes: data/table-of-attributes.md
+      - Feature Info: data/feature-info.md
+  - Styling:
+      - Feature Styling: styling/feature-styling.md
+      - Style Editors: styling/style-editors.md
+      - Labels: styling/labels.md
+  - Themes:
+      - Overview: themes/overview.md
+      - Built-in & Bundled Themes: themes/built-in-themes.md
+      - Creating a Custom Theme: themes/custom-themes.md
+  - Settings & Configuration:
+      - Settings Reference: settings/settings-reference.md
+      - Configuration Files: settings/configuration-files.md
+      - Localization: settings/localization.md
+  - Reference:
+      - Keyboard & Mouse: reference/keyboard-mouse.md
+      - File Locations: reference/file-locations.md
+  - About R.I.S.K.: about.md
+
+extra:
+  social:
+    - icon: fontawesome/solid/globe
+      link: https://risk.az/
+      name: risk.az
