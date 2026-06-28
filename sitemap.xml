@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://risk.az/aixm-viewer/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/about/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/about/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/about/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/workspace/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/workspace/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/workspace/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/data/aixm/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/aixm/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/aixm/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/data/feature-info/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/feature-info/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/feature-info/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/data/filtering/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/filtering/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/filtering/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/data/layers/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/layers/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/layers/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/data/shapefile-geojson/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/shapefile-geojson/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/shapefile-geojson/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/data/table-of-attributes/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/table-of-attributes/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/table-of-attributes/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/getting-started/loading-data/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/getting-started/loading-data/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/getting-started/loading-data/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/map/base-maps/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/map/base-maps/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/map/base-maps/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/map/coordinates/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/map/coordinates/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/map/coordinates/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/map/map-view/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/map/map-view/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/map/map-view/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/map/measure/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/map/measure/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/map/measure/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/reference/file-locations/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/reference/file-locations/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/reference/file-locations/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/reference/keyboard-mouse/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/reference/keyboard-mouse/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/reference/keyboard-mouse/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/settings/configuration-files/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/settings/configuration-files/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/settings/configuration-files/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/settings/localization/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/settings/localization/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/settings/localization/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/settings/settings-reference/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/settings/settings-reference/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/settings/settings-reference/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/styling/feature-styling/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/styling/feature-styling/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/styling/feature-styling/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/styling/labels/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/styling/labels/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/styling/labels/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/styling/style-editors/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/styling/style-editors/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/styling/style-editors/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/themes/built-in-themes/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/themes/built-in-themes/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/themes/built-in-themes/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/themes/custom-themes/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/themes/custom-themes/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/themes/custom-themes/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/themes/overview/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/themes/overview/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/themes/overview/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/about/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/about/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/about/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/workspace/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/workspace/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/workspace/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/data/aixm/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/aixm/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/aixm/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/data/feature-info/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/feature-info/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/feature-info/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/data/filtering/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/filtering/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/filtering/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/data/layers/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/layers/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/layers/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/data/shapefile-geojson/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/shapefile-geojson/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/shapefile-geojson/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/data/table-of-attributes/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/table-of-attributes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/table-of-attributes/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/getting-started/loading-data/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/getting-started/loading-data/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/getting-started/loading-data/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/map/base-maps/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/map/base-maps/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/map/base-maps/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/map/coordinates/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/map/coordinates/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/map/coordinates/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/map/map-view/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/map/map-view/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/map/map-view/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/map/measure/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/map/measure/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/map/measure/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/reference/file-locations/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/reference/file-locations/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/reference/file-locations/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/reference/keyboard-mouse/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/reference/keyboard-mouse/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/reference/keyboard-mouse/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/settings/configuration-files/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/settings/configuration-files/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/settings/configuration-files/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/settings/localization/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/settings/localization/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/settings/localization/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/settings/settings-reference/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/settings/settings-reference/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/settings/settings-reference/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/styling/feature-styling/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/styling/feature-styling/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/styling/feature-styling/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/styling/labels/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/styling/labels/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/styling/labels/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/styling/style-editors/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/styling/style-editors/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/styling/style-editors/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/themes/built-in-themes/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/themes/built-in-themes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/themes/built-in-themes/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/themes/custom-themes/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/themes/custom-themes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/themes/custom-themes/"/>
+    </url>
+    <url>
+        <loc>https://risk.az/aixm-viewer/ru/themes/overview/</loc>
+        <lastmod>2026-06-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/themes/overview/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/themes/overview/"/>
+    </url>
+</urlset>
