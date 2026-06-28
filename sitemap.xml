@@ -1,353 +1,353 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
-        <loc>https://risk.az/aixm-viewer/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/about/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/about/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/about/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/about/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/about/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/about/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/workspace/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/workspace/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/workspace/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/workspace/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/workspace/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/workspace/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/data/aixm/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/data/aixm/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/aixm/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/aixm/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/data/aixm/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/aixm/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/data/feature-info/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/data/feature-info/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/feature-info/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/feature-info/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/data/feature-info/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/feature-info/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/data/filtering/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/data/filtering/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/filtering/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/filtering/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/data/filtering/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/filtering/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/data/layers/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/data/layers/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/layers/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/layers/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/data/layers/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/layers/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/data/shapefile-geojson/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/data/shapefile-geojson/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/shapefile-geojson/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/shapefile-geojson/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/data/shapefile-geojson/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/shapefile-geojson/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/data/table-of-attributes/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/data/table-of-attributes/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/table-of-attributes/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/table-of-attributes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/data/table-of-attributes/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/table-of-attributes/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/getting-started/loading-data/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/getting-started/loading-data/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/getting-started/loading-data/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/getting-started/loading-data/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/getting-started/loading-data/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/getting-started/loading-data/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/map/base-maps/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/map/base-maps/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/map/base-maps/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/map/base-maps/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/map/base-maps/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/map/base-maps/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/map/coordinates/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/map/coordinates/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/map/coordinates/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/map/coordinates/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/map/coordinates/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/map/coordinates/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/map/map-view/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/map/map-view/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/map/map-view/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/map/map-view/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/map/map-view/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/map/map-view/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/map/measure/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/map/measure/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/map/measure/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/map/measure/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/map/measure/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/map/measure/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/reference/file-locations/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/reference/file-locations/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/reference/file-locations/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/reference/file-locations/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/reference/file-locations/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/reference/file-locations/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/reference/keyboard-mouse/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/reference/keyboard-mouse/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/reference/keyboard-mouse/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/reference/keyboard-mouse/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/reference/keyboard-mouse/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/reference/keyboard-mouse/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/settings/configuration-files/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/settings/configuration-files/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/settings/configuration-files/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/settings/configuration-files/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/settings/configuration-files/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/settings/configuration-files/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/settings/localization/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/settings/localization/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/settings/localization/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/settings/localization/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/settings/localization/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/settings/localization/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/settings/settings-reference/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/settings/settings-reference/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/settings/settings-reference/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/settings/settings-reference/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/settings/settings-reference/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/settings/settings-reference/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/styling/feature-styling/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/styling/feature-styling/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/styling/feature-styling/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/styling/feature-styling/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/styling/feature-styling/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/styling/feature-styling/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/styling/labels/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/styling/labels/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/styling/labels/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/styling/labels/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/styling/labels/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/styling/labels/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/styling/style-editors/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/styling/style-editors/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/styling/style-editors/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/styling/style-editors/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/styling/style-editors/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/styling/style-editors/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/themes/built-in-themes/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/themes/built-in-themes/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/themes/built-in-themes/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/themes/built-in-themes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/themes/built-in-themes/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/themes/built-in-themes/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/themes/custom-themes/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/themes/custom-themes/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/themes/custom-themes/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/themes/custom-themes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/themes/custom-themes/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/themes/custom-themes/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/themes/overview/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/themes/overview/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/themes/overview/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/themes/overview/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/themes/overview/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/themes/overview/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/about/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/about/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/about/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/about/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/about/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/about/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/workspace/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/workspace/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/workspace/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/workspace/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/workspace/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/workspace/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/data/aixm/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/aixm/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/aixm/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/aixm/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/aixm/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/data/aixm/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/data/feature-info/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/feature-info/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/feature-info/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/feature-info/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/feature-info/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/data/feature-info/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/data/filtering/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/filtering/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/filtering/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/filtering/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/filtering/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/data/filtering/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/data/layers/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/layers/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/layers/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/layers/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/layers/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/data/layers/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/data/shapefile-geojson/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/shapefile-geojson/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/shapefile-geojson/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/shapefile-geojson/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/shapefile-geojson/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/data/shapefile-geojson/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/data/table-of-attributes/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/table-of-attributes/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/data/table-of-attributes/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/data/table-of-attributes/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/data/table-of-attributes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/data/table-of-attributes/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/getting-started/loading-data/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/getting-started/loading-data/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/getting-started/loading-data/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/getting-started/loading-data/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/getting-started/loading-data/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/getting-started/loading-data/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/map/base-maps/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/map/base-maps/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/map/base-maps/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/map/base-maps/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/map/base-maps/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/map/base-maps/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/map/coordinates/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/map/coordinates/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/map/coordinates/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/map/coordinates/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/map/coordinates/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/map/coordinates/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/map/map-view/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/map/map-view/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/map/map-view/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/map/map-view/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/map/map-view/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/map/map-view/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/map/measure/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/map/measure/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/map/measure/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/map/measure/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/map/measure/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/map/measure/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/reference/file-locations/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/reference/file-locations/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/reference/file-locations/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/reference/file-locations/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/reference/file-locations/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/reference/file-locations/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/reference/keyboard-mouse/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/reference/keyboard-mouse/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/reference/keyboard-mouse/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/reference/keyboard-mouse/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/reference/keyboard-mouse/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/reference/keyboard-mouse/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/settings/configuration-files/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/settings/configuration-files/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/settings/configuration-files/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/settings/configuration-files/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/settings/configuration-files/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/settings/configuration-files/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/settings/localization/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/settings/localization/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/settings/localization/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/settings/localization/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/settings/localization/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/settings/localization/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/settings/settings-reference/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/settings/settings-reference/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/settings/settings-reference/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/settings/settings-reference/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/settings/settings-reference/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/settings/settings-reference/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/styling/feature-styling/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/styling/feature-styling/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/styling/feature-styling/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/styling/feature-styling/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/styling/feature-styling/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/styling/feature-styling/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/styling/labels/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/styling/labels/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/styling/labels/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/styling/labels/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/styling/labels/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/styling/labels/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/styling/style-editors/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/styling/style-editors/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/styling/style-editors/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/styling/style-editors/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/styling/style-editors/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/styling/style-editors/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/themes/built-in-themes/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/themes/built-in-themes/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/themes/built-in-themes/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/themes/built-in-themes/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/themes/built-in-themes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/themes/built-in-themes/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/themes/custom-themes/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/themes/custom-themes/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/themes/custom-themes/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/themes/custom-themes/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/themes/custom-themes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/themes/custom-themes/"/>
     </url>
     <url>
-        <loc>https://risk.az/aixm-viewer/ru/themes/overview/</loc>
+        <loc>https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/themes/overview/</loc>
         <lastmod>2026-06-28</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://risk.az/aixm-viewer/ru/themes/overview/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://risk.az/aixm-viewer/themes/overview/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/ru/themes/overview/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ahmadovmahammad.github.io/aixm-viewer-docs/themes/overview/"/>
     </url>
 </urlset>
