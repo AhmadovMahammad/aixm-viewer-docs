@@ -1,8 +1,8 @@
 site_name: AIXM Viewer Documentation
 site_description: User guide for AixmViewer - an aeronautical (AIXM) GIS map viewer.
 site_author: R.I.S.K. Company
-# Update this to the real hosting URL once known - it is used for social card og:image links.
-site_url: https://risk.az/aixm-viewer/
+# Used for social card og:image links and canonical URLs.
+site_url: https://ahmadovmahammad.github.io/aixm-viewer-docs/
 
 # Footer copyright with a link back to R.I.S.K.
 copyright: Copyright &copy; 2026 <a href="https://risk.az/" target="_blank" rel="noopener">R.I.S.K. Company</a>
